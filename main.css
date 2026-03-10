@@ -1,0 +1,373 @@
+.more-pens {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 10;
+  font-family: "Montserrat";
+  font-size: 12px;
+}
+
+a.white-mode, a.white-mode:link, a.white-mode:visited, a.white-mode:active {
+  font-family: "Montserrat";
+  font-size: 12px;
+  text-decoration: none;        
+  /* background: linear-gradient(135deg, #fff0f5, #ffe6ea);*/
+  padding: 4px 8px;
+  color: #f7f7f7;
+}
+
+a.white-mode:hover, a.white-mode:link:hover, a.white-mode:visited:hover, a.white-mode:active:hover {
+  background: linear-gradient(135deg, #fff0f5, #ffe6ea);
+}
+
+.title {
+  z-index: 9999 !important;
+  position: absolute;
+  left: 50%;
+  top: 42%;
+  transform: translateX(-50%) translateY(-50%);
+  font-family: "Montserrat";
+  text-align: center;
+  width: 100%;
+}
+
+.title h1 {
+  z-index: 99;
+  position: relative;
+  color: #fff;
+  font-weight: 100;
+  font-size: 70px;
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+  text-shadow: 0 0 10px #ff006c, 0 0 20px #ff006c, 0 0 30px #ff006c, 0 0 40px #ff417d, 0 0 70px #ff417d, 0 0 80px #ff417d, 0 0 100px #ff417d, 0 0 150px #ff417d;
+}
+
+.title h1 span {
+  z-index: 99;
+  font-weight: 600;
+  padding: 0;
+  margin: 0;
+  color: #ffffff;
+}
+
+.title h3 {
+  z-index: 99;
+  font-weight: 200;
+  font-size: 26px;
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+
+/* 爱心css */
+canvas {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.img {
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  transform: translate(-50%, -50%);
+  width: 420px;
+  height: 420px;
+}
+
+#pinkboard {
+  position: relative;
+  top: 0%;
+  left: 0%;
+  height: 429px;
+}
+
+.STARDUST1 {
+  position: relative !important;
+  top: -60px;
+}
+
+.STARDUST2 {
+  position: relative !important;
+  top: -40px;
+}
+
+.STARDUST3 {
+  position: relative !important;
+  top: -20px;
+}
+
+/* 星空css */
+html, body {
+  padding: 0px;
+  margin: 0px;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  -webkit-filter: contrast(120%);
+  filter: contrast(120%);
+  background-image: radial-gradient(1600px at 70% 120%, rgba(33, 39, 80, 1) 10%, #020409 100%) !important;        /* background-color: black; */
+}
+
+.container2 {
+
+  /* z-index: 8; */
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(1600px at 70% 120%, rgba(33, 39, 80, 1) 10%, #020409 100%) !important;
+}
+
+.content {
+  width: inherit;
+  height: inherit;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(1600px at 70% 120%, rgba(33, 39, 80, 1) 10%, #020409 100%) !important;
+}
+
+#universe {
+  width: 100%;
+  height: 100%;
+}
+
+#footerContent {
+  font-family: sans-serif;
+  font-size: 110%;
+  color: rgba(200, 220, 255, 0.3);
+  width: 100%;
+  position: fixed;
+  bottom: 0px;
+  padding: 20px;
+  text-align: center;
+  z-index: 20;
+}
+
+/* #footer {
+  position: absolute;
+  bottom: 0px;
+  height: 300px;
+  width: 100%;
+} */
+#scene {
+  height: 100%;
+  position: absolute;
+  left: 50%;
+  margin-left: -800px;
+}
+
+a {
+  text-decoration: none;
+  color: rgba(200, 220, 255, 1);
+  opacity: 0.4;
+  transition: opacity 0.4s ease;
+}
+
+a:hover {
+  opacity: 1;
+}
+
+/* heart image: https://stackoverflow.com/a/51216413 */
+img {
+
+  /* width: 200px; */
+  aspect-ratio: 1;
+  object-fit: cover;
+  --_m: radial-gradient(#000 69%, #0000 70%) 84.5% fill/100%;
+  -webkit-mask-box-image: var(--_m);
+  mask-border: var(--_m);
+  clip-path: polygon(-41% 0, 50% 91%, 141% 0);
+}
+/* --- CSS CHO CONFETTI --- */
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #ff4da6;
+  animation: fall 3s linear forwards;
+  z-index: 9999;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0) rotate(0);
+  }
+  100% {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+/* --- CSS CHO TRÁI TIM CLICK ĐƯỢC --- */
+#pinkboard {
+  position: relative;
+  top: 0%;
+  left: 0%;
+  height: 429px;
+  cursor: pointer;
+  z-index: 100;
+}
+
+/* Đảm bảo ảnh không che trái tim */
+.img {
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  transform: translate(-50%, -50%);
+  width: 420px;
+  height: 420px;
+  z-index: 50;
+}/* --- CSS CHO THƯ TÌNH --- */
+/* --- CSS CHO THƯ TÌNH (GIỮA MÀN HÌNH) --- */
+/* --- CSS CHO THƯ TÌNH (GIỮA MÀN HÌNH) --- */
+#letter {
+  display:center;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(135deg, #fff0f5, #ffe6ea);;
+  padding: 50px;
+  border-radius: 30px;
+  width: 500px;
+  max-width: 90%;
+  box-shadow: 0 0 60px rgba(255, 77, 166, 0.6);
+  z-index: 10000;
+  text-align: center;
+  position: relative;
+  animation: letterPop 0.5s ease-out;
+}
+
+@keyframes letterPop {
+  0% {
+    transform: translate(-50%, -50%) scale(0.5);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+}
+
+/* --- CSS CHO FORM TRẢ LỜI --- */
+#question {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(255, 77, 166, 0.4);
+  z-index: 10000;
+  text-align: center;
+}
+
+/* --- CSS CHO 4 GÓC STICKER --- */
+.corner-sticker {
+  position: absolute;
+  font-size: 40px;
+  animation: bounce 2s infinite;
+}
+
+.corner-sticker.top-left {
+  top: -20px;
+  left: -20px;
+  animation-delay: 0s;
+}
+
+.corner-sticker.top-right {
+  top: -20px;
+  right: -20px;
+  animation-delay: 0.5s;
+}
+
+.corner-sticker.bottom-left {
+  bottom: -20px;
+  left: -20px;
+  animation-delay: 1s;
+}
+
+.corner-sticker.bottom-right {
+  bottom: -20px;
+  right: -20px;
+  animation-delay: 1.5s;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* --- CSS CHO CONFETTI --- */
+.confetti {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  background: #ff4da6;
+  animation: fall 3s linear forwards;
+  z-index: 9999;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0) rotate(0);
+  }
+  100% {
+    transform: translateY(100vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+/* --- CSS CHO TRÁI TIM CLICK ĐƯỢC --- */
+#pinkboard {
+  position: relative;
+  top: 0%;
+  left: 0%;
+  height: 429px;
+  cursor: pointer;
+  z-index: 100;
+}
+
+.img {
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  transform: translate(-50%, -50%);
+  width: 420px;
+  height: 420px;
+  z-index: 50;
+}
+
+/* --- CSS CHO BODY --- */
+html, body {
+  padding: 0px;
+  margin: 0px;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  overflow: hidden;
+  
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  -webkit-filter: contrast(120%);
+  filter: contrast(120%);
+  background-image: radial-gradient(1600px at 70% 120%, rgba(33, 39, 80, 1) 10%, #020409 100%) !important;
+}
