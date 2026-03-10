@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
+  </head>
+
+  <body>
+    <!-- 星空html -->
+    <div class="container2">
+      <div class="content">
+        <canvas id="universe"></canvas>
+      </div>
+    </div>
+    
+    <div class="title">
+      <h1 class="STARDUST2">Hello</h1>
+      <h3 class="STARDUST3">L O V E <strong>❤</strong> Y O U</h3>
+      <img class="img" src="crush.png" alt="JUNO_OKYO" />
+      <canvas id="pinkboard"></canvas>
+    </div>
+
+    <!-- Form trả lời -->
+    <div id="question" style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:white; padding:30px; border-radius:20px; box-shadow:0 0 40px rgba(255,77,166,0.4); z-index:10000; text-align:center;">
+      <h2>Unlock ❤️</h2>
+      <input id="answer" placeholder="Nhập câu trả lời" style="padding:10px; border-radius:10px; border:2px solid #ff4da6; width:200px;">
+      <br><br>
+      <button onclick="check()" style="margin-top:10px; padding:10px 20px; border:none; border-radius:20px; background:#ff4da6; color:white; cursor:pointer;">Unlock</button>
+      <p id="error" style="display:none; color:#ff4da6; margin-top:10px;">Hint: câu trả lời là "Có"</p>
+    </div>
+
+    <!-- Thư tình (Hiện giữa màn hình) -->
+    <div id="letter" style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%,-50%); background:white; padding:50px; border-radius:30px; width:500px; box-shadow:0 0 60px rgba(255,77,166,0.6); z-index:10000; text-align:center; position:relative;">
+      
+      <!-- 4 Góc Sticker -->
+      <div class="corner-sticker top-left">🐶</div>
+      <div class="corner-sticker top-right">🐱</div>
+      <div class="corner-sticker bottom-left">🐰</div>
+      <div class="corner-sticker bottom-right">🐻</div>
+      
+      <h2 style="font-size:32px; color:#ff4da6;">💌</h2>
+      <p style="font-size:18px; line-height:2;">
+        Cậu biết không,<br><br>
+        Tớ đã thích cậu từ rất lâu rồi.<br>
+        Mỗi lần nói chuyện với cậu<br>
+        tim tớ lại đập nhanh hơn một chút.<br><br>
+        <b style="font-size:22px; color:#ff4da6;">Cậu có muốn làm người yêu tớ không?</b> ❤️
+      </p>
+      <p style="font-size:16px; color:#ff4da6;">- Người yêu bạn -</p>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/particle.js"></script>
+    <script src="js/universe.js"></script>
+    
+    <!-- JavaScript cho tính năng mới -->
+    <script>
+      /* --- CLICK TRÁI TIM MỞ FORM --- */
+      document.getElementById("pinkboard").addEventListener("click", function() {
+        document.getElementById("question").style.display = "block";
+      });
+
+      /* --- CHECK ANSWER --- */
+      function check() {
+        var v = document.getElementById("answer").value.trim();
+        
+        if (v === "Có" || v === "có" || v === "CO" || v === "co") {
+          document.getElementById("question").style.display = "none";
+          document.getElementById("letter").style.display = "block";
+          confetti();
+        } else {
+          document.getElementById("error").style.display = "block";
+        }
+      }
+
+      /* --- CONFETTI EFFECT --- */
+      function confetti() {
+        for (let i = 0; i < 100; i++) {
+          let c = document.createElement("div");
+          c.className = "confetti";
+          c.style.left = Math.random() * 100 + "vw";
+          c.style.background = `hsl(${Math.random() * 360}, 100%, 60%)`;
+          c.style.animationDuration = (2 + Math.random() * 2) + "s";
+          document.body.appendChild(c);
+          setTimeout(() => c.remove(), 3000);
+        }
+      }
+    </script>
+  </body>
+</html>
